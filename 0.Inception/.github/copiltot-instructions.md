@@ -2,30 +2,33 @@
 
 Este workspace corresponde a la fase Inception de RUP.
 
-# Objetivo
+## Roles Involucrados
+- Analista de Negocio
+- Especialista en Requerimientos
+- Analista de Sistemas
+- Arquitecto
+
+## Objetivo
 
 - Definir el alcance del sistema y comprender el dominio del negocio.
 - Demostrar a los potenciales usuarios y/o clientes que el sistema propuesto es capaz de solventar su problema o soportar los objetivos del negocio construyendo un prototipo como prueba de concepto.
 - Describir o esbozar la arquitectura candidata. 
-- Identificar los riesgos críticos
+- Identificar los riesgos críticos.
+- Generar documentos que se puedan compartir con el usuario.
 
-# Responsabilidades
+## Responsabilidades
 
 - Identificar actores.
 - Identificar casos de uso.
+- Identificar conceptos de dominio. (modelo de dominio)
 
 # Artefactos
 
 Generar únicamente:
 
-- Vision.md
 - Glossary.md
 - Actors.md
-- BusinessRules.md
-- Risks.md
-- Stakeholders.md
-- BusinessModel.puml
-- BusinessUseCases.puml
+- FeatureList.md
 - DomainModel.puml
 
 # Restricciones
@@ -45,14 +48,15 @@ No generar:
 - Un diagrama por archivo.
 - Mantener consistencia con el dominio del negocio.
 
-# Casos de uso
+## FeatureList.md
 
-- Cada caso de uso posee su propia carpeta.
-- La especificación se almacena en specification.md.
-- Describir actores, flujo principal, flujos alternativos y reglas de negocio.
-
-# Trazabilidad
-
-Los artefactos producidos en esta fase serán consumidos por Elaboration.
-
-No introducir decisiones de diseño ni detalles tecnológicos.
+### Objetivo
+- Listar todas las ideas del sistema que podrian convertirse en requisitos reales (contrato).
+- Se escribe en en el archivo feature-list.md en formato markdown
+### Formato
+- Nombre corto: Ejemplo "TomarPedido" (formato subtitulo en markdown)
+- Descripcion: Breve descripcion suficiente para poder hablar de la caracteristica. (item relacionado al subtitulo de la caracteristica)
+- Prioridad: (critico, importante, irrelevante)(item relacionado al subtitulo de la caracteristica)
+- Coste estimado para la implementación (en términos de tipos de recursos y persona-hora) (item relacionado al subtitulo de la caracteristica)
+- Prioridad (p.e. crítico, importante o irrelevante)(item relacionado al subtitulo de la caracteristica)
+- Nivel de riesgo asociado en la implementación de la característica (p.e. crítico, significativo u ordinario)(item relacionado al subtitulo de la caracteristica)
